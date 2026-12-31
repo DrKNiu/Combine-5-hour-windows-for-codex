@@ -44,7 +44,3 @@ Each greeting asks GPT-6 Luna (`gpt-6-luna`, low reasoning effort) to say
 hi and name its model in a fresh temporary session. The reply appears in
 the terminal. If a request fails, the script prints the error and tries
 again at the next interval.
-
-From another directory on this computer, run
-`python /mnt/hgfs/useless/chatgpt/c5h.py`. The older `say-hi.py` and
-`say_hi.py` scripts use their own interval setting.
